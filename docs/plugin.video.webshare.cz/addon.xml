@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.webshare.cz"
+       name="Webshare.cz"
+       version="1.0.0"
+       provider-name="pavelpavlovic">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Play video files from your own Webshare.cz account</summary>
+    <summary lang="cs_CZ">Přehrávání videosouborů z vlastního účtu Webshare.cz</summary>
+    <summary lang="sk_SK">Prehrávanie videosúborov z vlastného účtu Webshare.cz</summary>
+    <description lang="en_GB">Search your Webshare.cz account and play video files on Kodi. A Webshare.cz account is required and must be entered in the addon settings; the addon hosts no content of its own and only talks to the official Webshare API on your behalf. VIP membership is needed for uninterrupted playback, exactly as on the Webshare website.</description>
+    <description lang="cs_CZ">Vyhledávání na Webshare.cz a přehrávání videosouborů v Kodi. Doplněk vyžaduje vlastní účet na Webshare.cz, který se zadává v nastavení. Doplněk sám o sobě neposkytuje žádný obsah, pouze komunikuje s oficiálním API Webshare vaším jménem. Pro plynulé přehrávání je potřeba VIP členství, stejně jako na webu Webshare.</description>
+    <description lang="sk_SK">Vyhľadávanie na Webshare.cz a prehrávanie videosúborov v Kodi. Doplnok vyžaduje vlastný účet na Webshare.cz, ktorý sa zadáva v nastaveniach. Doplnok sám o sebe neposkytuje žiadny obsah, iba komunikuje s oficiálnym API Webshare vo vašom mene. Pre plynulé prehrávanie je potrebné VIP členstvo, rovnako ako na webe Webshare.</description>
+    <disclaimer lang="en_GB">This addon is not affiliated with Webshare.cz. You need your own account and you are responsible for what you access with it.</disclaimer>
+    <disclaimer lang="cs_CZ">Doplněk není nijak spojen s provozovatelem Webshare.cz. Potřebujete vlastní účet a nesete odpovědnost za obsah, ke kterému přistupujete.</disclaimer>
+    <license>GPL-3.0-or-later</license>
+    <platform>all</platform>
+    <language>cs sk en</language>
+    <forum></forum>
+    <website>https://webshare.cz/</website>
+    <source>https://github.com/pavelpavlovic/pavelpavlovic</source>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.png</fanart>
+    </assets>
+    <news>v1.0.0
+- First release.
+- Search, paging, favourites, local search history and Webshare watch history.
+- Token is cached and refreshed automatically after a password change.
+- Bundled pure-python md5crypt, so login works on Python 3.13+ where the
+  standard library crypt module no longer exists.
+- Stream links are requested as video_stream with a stable device id and fall
+  back to a plain download link when a file has no stream variant.
+</news>
+  </extension>
+</addon>

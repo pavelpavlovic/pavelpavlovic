@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+  <section id="plugin.video.webshare.cz">
+
+    <category id="account" label="30000" help="">
+      <group id="1" label="30000">
+        <setting id="username" type="string" label="30001" help="">
+          <level>0</level>
+          <default></default>
+          <control type="edit" format="string">
+            <heading>30001</heading>
+          </control>
+        </setting>
+        <setting id="password" type="string" label="30002" help="">
+          <level>0</level>
+          <default></default>
+          <control type="edit" format="string">
+            <heading>30002</heading>
+            <hidden>true</hidden>
+          </control>
+        </setting>
+        <setting id="check_login" type="action" label="30003" help="">
+          <level>0</level>
+          <data>RunPlugin(plugin://plugin.video.webshare.cz/?action=check_login)</data>
+          <control type="button" format="action">
+            <close>false</close>
+          </control>
+        </setting>
+      </group>
+    </category>
+
+    <category id="browsing" label="30004" help="">
+      <group id="1" label="30004">
+        <setting id="page_size" type="integer" label="30005" help="">
+          <level>0</level>
+          <default>50</default>
+          <constraints>
+            <minimum>10</minimum>
+            <step>10</step>
+            <maximum>200</maximum>
+          </constraints>
+          <control type="slider" format="integer">
+            <popup>false</popup>
+          </control>
+        </setting>
+        <setting id="category" type="string" label="30006" help="">
+          <level>0</level>
+          <default>video</default>
+          <constraints>
+            <options>
+              <option label="30310">video</option>
+              <option label="30311">audio</option>
+              <option label="30312">images</option>
+              <option label="30313">archives</option>
+              <option label="30314">docs</option>
+              <option label="30315"></option>
+            </options>
+          </constraints>
+          <control type="list" format="string">
+            <heading>30006</heading>
+          </control>
+        </setting>
+        <setting id="sort" type="string" label="30007" help="">
+          <level>0</level>
+          <default>recent</default>
+          <constraints>
+            <options>
+              <option label="30300">recent</option>
+              <option label="30301">rating</option>
+              <option label="30302">largest</option>
+              <option label="30303">smallest</option>
+              <option label="30304">relevance</option>
+            </options>
+          </constraints>
+          <control type="list" format="string">
+            <heading>30007</heading>
+          </control>
+        </setting>
+      </group>
+    </category>
+
+    <category id="advanced" label="30010" help="">
+      <group id="1" label="30008">
+        <setting id="force_download_link" type="boolean" label="30009" help="30019">
+          <level>1</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="2" label="30010">
+        <setting id="reset_uuid" type="action" label="30011" help="30020">
+          <level>1</level>
+          <data>RunPlugin(plugin://plugin.video.webshare.cz/?action=reset_uuid)</data>
+          <control type="button" format="action">
+            <close>false</close>
+          </control>
+        </setting>
+      </group>
+    </category>
+
+  </section>
+</settings>

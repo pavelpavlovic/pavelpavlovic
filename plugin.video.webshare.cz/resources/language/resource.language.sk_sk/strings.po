@@ -1,0 +1,218 @@
+# Kodi Media Center language file
+# Addon Name: Webshare.cz
+# Addon id: plugin.video.webshare.cz
+# Addon Provider: pavelpavlovic
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.webshare.cz\n"
+"Report-Msgid-Bugs-To: https://github.com/pavelpavlovic/pavelpavlovic\n"
+"Language-Team: Slovak\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: sk_SK\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgctxt "#30000"
+msgid "Account"
+msgstr "Účet"
+
+msgctxt "#30001"
+msgid "Username or e-mail"
+msgstr "Používateľské meno alebo e-mail"
+
+msgctxt "#30002"
+msgid "Password"
+msgstr "Heslo"
+
+msgctxt "#30003"
+msgid "Verify login"
+msgstr "Overiť prihlásenie"
+
+msgctxt "#30004"
+msgid "Browsing"
+msgstr "Prehliadanie"
+
+msgctxt "#30005"
+msgid "Results per page"
+msgstr "Počet výsledkov na stránku"
+
+msgctxt "#30006"
+msgid "Category"
+msgstr "Kategória"
+
+msgctxt "#30007"
+msgid "Sort order"
+msgstr "Zoradenie"
+
+msgctxt "#30008"
+msgid "Playback"
+msgstr "Prehrávanie"
+
+msgctxt "#30009"
+msgid "Always request a download link instead of a stream"
+msgstr "Vždy žiadať odkaz na stiahnutie namiesto streamu"
+
+msgctxt "#30010"
+msgid "Advanced"
+msgstr "Pokročilé"
+
+msgctxt "#30011"
+msgid "Reset device ID"
+msgstr "Obnoviť ID zariadenia"
+
+msgctxt "#30019"
+msgid "Use this only if playback fails. Download links may count towards your daily limit."
+msgstr "Zapnite iba ak prehrávanie zlyháva. Odkazy na stiahnutie sa môžu počítať do denného limitu."
+
+msgctxt "#30020"
+msgid "Webshare ties stream links to a device ID. Reset it if the server refuses to hand out links."
+msgstr "Webshare viaže odkazy na ID zariadenia. Obnovte ho, ak server odmieta vydať odkaz."
+
+msgctxt "#30100"
+msgid "Search"
+msgstr "Vyhľadávanie"
+
+msgctxt "#30101"
+msgid "Search history"
+msgstr "História hľadania"
+
+msgctxt "#30102"
+msgid "Watch history on Webshare"
+msgstr "História prehrávania na Webshare"
+
+msgctxt "#30103"
+msgid "Favourites"
+msgstr "Obľúbené"
+
+msgctxt "#30104"
+msgid "Account information"
+msgstr "Informácie o účte"
+
+msgctxt "#30105"
+msgid "Settings"
+msgstr "Nastavenia"
+
+msgctxt "#30106"
+msgid "Next page"
+msgstr "Ďalšia stránka"
+
+msgctxt "#30107"
+msgid "Clear history"
+msgstr "Vymazať históriu"
+
+msgctxt "#30108"
+msgid "Remove from list"
+msgstr "Odobrať zo zoznamu"
+
+msgctxt "#30109"
+msgid "File information"
+msgstr "Informácie o súbore"
+
+msgctxt "#30110"
+msgid "Add to favourites"
+msgstr "Pridať do obľúbených"
+
+msgctxt "#30111"
+msgid "Remove from favourites"
+msgstr "Odobrať z obľúbených"
+
+msgctxt "#30200"
+msgid "What are you looking for?"
+msgstr "Čo hľadáte?"
+
+msgctxt "#30201"
+msgid "Enter your Webshare.cz username and password in the addon settings."
+msgstr "Zadajte prihlasovacie údaje k Webshare.cz v nastaveniach doplnku."
+
+msgctxt "#30202"
+msgid "Login failed: %s"
+msgstr "Prihlásenie zlyhalo: %s"
+
+msgctxt "#30203"
+msgid "Nothing found"
+msgstr "Nič sa nenašlo"
+
+msgctxt "#30204"
+msgid "Could not get a playback link: %s"
+msgstr "Nepodarilo sa získať odkaz na prehranie: %s"
+
+msgctxt "#30205"
+msgid "VIP active until %s"
+msgstr "VIP aktívne do %s"
+
+msgctxt "#30206"
+msgid "VIP is not active, playback speed will be limited."
+msgstr "VIP nie je aktívne, rýchlosť prehrávania bude obmedzená."
+
+msgctxt "#30207"
+msgid "Device ID has been reset."
+msgstr "ID zariadenia bolo obnovené."
+
+msgctxt "#30208"
+msgid "The list is empty."
+msgstr "Zoznam je prázdny."
+
+msgctxt "#30209"
+msgid "Webshare error: %s"
+msgstr "Chyba Webshare: %s"
+
+msgctxt "#30210"
+msgid "File password"
+msgstr "Heslo k súboru"
+
+msgctxt "#30211"
+msgid "Logged in as %s"
+msgstr "Prihlásený ako %s"
+
+msgctxt "#30212"
+msgid "page %d of %d"
+msgstr "strana %d z %d"
+
+msgctxt "#30213"
+msgid "Stored files: %s (%s)"
+msgstr "Uložené súbory: %s (%s)"
+
+msgctxt "#30300"
+msgid "Newest"
+msgstr "Najnovšie"
+
+msgctxt "#30301"
+msgid "Best rated"
+msgstr "Najlepšie hodnotené"
+
+msgctxt "#30302"
+msgid "Largest"
+msgstr "Najväčšie"
+
+msgctxt "#30303"
+msgid "Smallest"
+msgstr "Najmenšie"
+
+msgctxt "#30304"
+msgid "Relevance"
+msgstr "Relevancia"
+
+msgctxt "#30310"
+msgid "Video"
+msgstr "Video"
+
+msgctxt "#30311"
+msgid "Audio"
+msgstr "Hudba"
+
+msgctxt "#30312"
+msgid "Images"
+msgstr "Obrázky"
+
+msgctxt "#30313"
+msgid "Archives"
+msgstr "Archívy"
+
+msgctxt "#30314"
+msgid "Documents"
+msgstr "Dokumenty"
+
+msgctxt "#30315"
+msgid "All files"
+msgstr "Všetky súbory"

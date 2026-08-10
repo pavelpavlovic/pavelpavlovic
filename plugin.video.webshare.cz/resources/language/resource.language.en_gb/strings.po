@@ -1,0 +1,218 @@
+# Kodi Media Center language file
+# Addon Name: Webshare.cz
+# Addon id: plugin.video.webshare.cz
+# Addon Provider: pavelpavlovic
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.webshare.cz\n"
+"Report-Msgid-Bugs-To: https://github.com/pavelpavlovic/pavelpavlovic\n"
+"Language-Team: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30000"
+msgid "Account"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Username or e-mail"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Password"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Verify login"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Browsing"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Results per page"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Category"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Sort order"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Always request a download link instead of a stream"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Advanced"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Reset device ID"
+msgstr ""
+
+msgctxt "#30019"
+msgid "Use this only if playback fails. Download links may count towards your daily limit."
+msgstr ""
+
+msgctxt "#30020"
+msgid "Webshare ties stream links to a device ID. Reset it if the server refuses to hand out links."
+msgstr ""
+
+msgctxt "#30100"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Search history"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Watch history on Webshare"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Favourites"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Account information"
+msgstr ""
+
+msgctxt "#30105"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#30106"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#30107"
+msgid "Clear history"
+msgstr ""
+
+msgctxt "#30108"
+msgid "Remove from list"
+msgstr ""
+
+msgctxt "#30109"
+msgid "File information"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Add to favourites"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Remove from favourites"
+msgstr ""
+
+msgctxt "#30200"
+msgid "What are you looking for?"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Enter your Webshare.cz username and password in the addon settings."
+msgstr ""
+
+msgctxt "#30202"
+msgid "Login failed: %s"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Nothing found"
+msgstr ""
+
+msgctxt "#30204"
+msgid "Could not get a playback link: %s"
+msgstr ""
+
+msgctxt "#30205"
+msgid "VIP active until %s"
+msgstr ""
+
+msgctxt "#30206"
+msgid "VIP is not active, playback speed will be limited."
+msgstr ""
+
+msgctxt "#30207"
+msgid "Device ID has been reset."
+msgstr ""
+
+msgctxt "#30208"
+msgid "The list is empty."
+msgstr ""
+
+msgctxt "#30209"
+msgid "Webshare error: %s"
+msgstr ""
+
+msgctxt "#30210"
+msgid "File password"
+msgstr ""
+
+msgctxt "#30211"
+msgid "Logged in as %s"
+msgstr ""
+
+msgctxt "#30212"
+msgid "page %d of %d"
+msgstr ""
+
+msgctxt "#30213"
+msgid "Stored files: %s (%s)"
+msgstr ""
+
+msgctxt "#30300"
+msgid "Newest"
+msgstr ""
+
+msgctxt "#30301"
+msgid "Best rated"
+msgstr ""
+
+msgctxt "#30302"
+msgid "Largest"
+msgstr ""
+
+msgctxt "#30303"
+msgid "Smallest"
+msgstr ""
+
+msgctxt "#30304"
+msgid "Relevance"
+msgstr ""
+
+msgctxt "#30310"
+msgid "Video"
+msgstr ""
+
+msgctxt "#30311"
+msgid "Audio"
+msgstr ""
+
+msgctxt "#30312"
+msgid "Images"
+msgstr ""
+
+msgctxt "#30313"
+msgid "Archives"
+msgstr ""
+
+msgctxt "#30314"
+msgid "Documents"
+msgstr ""
+
+msgctxt "#30315"
+msgid "All files"
+msgstr ""
