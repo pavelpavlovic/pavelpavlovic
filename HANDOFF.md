@@ -71,7 +71,7 @@ všechny soubory mají povinné pole `type`.
    Kdyby to propadlo, předělá se rovina *pravidel*, ne celý strom.
 2. **První reálný projekt.** Zamýšlený pilot je AI security pod kořenem
    „vydělej co nejjednodušeji co nejvíc peněz".
-3. **Rozhodnout uspořádání gitu vůči SMB** — viz níž.
+3. ~~Rozhodnout uspořádání gitu vůči SMB~~ — hotovo, viz níž.
 
 ## Co je vědomě odložené
 
@@ -81,18 +81,38 @@ všechny soubory mají povinné pole `type`.
   schéma pro rozpočet rekurzivního rozpadu neexistuje. Až budou vlastní data,
   přepiš je v `POLICY.md`.
 
-## Git a SMB — nutná opatrnost
+## Uspořádání gitu vůči SMB — rozhodnuto
 
-Strom má ležet na SMB sdílení, aby na něj viděl Odoo KB MCP.
-**Repozitář `.git` na sdílení nepatří.** Git zakládá `.git/index.lock`
-výhradním otevřením a pak ho přejmenovává přes `index` — obojí je na SMB
-nespolehlivé a hlášené příznaky jsou přesně tyhle: selhání přejmenování
-a uvízlé zámky. Řešení v `goaltree/README.md` a v odpovědi níž.
+Strom leží na SMB sdílení, **edituje se přímo tam**, Odoo KB MCP z něj jen čte.
 
-Proto už teď platí: **jen malá písmena a ASCII v názvech, žádné symlinky**
-(místo symlinku `CLAUDE.md` → `AGENTS.md` se používá řádek `@AGENTS.md`).
-Skript volej jako `bash goaltree/bin/new-node.sh`, protože bit spustitelnosti
-se na SMB obvykle nezachová.
+**`.git` na sdílení nepatří.** Git zakládá `.git/index.lock` výhradním otevřením
+a pak ho přejmenovává přes `index` — obojí je na SMB nespolehlivé a hlášené
+příznaky jsou přesně tyhle: selhání přejmenování a uvízlé zámky.
+
+Zvolené uspořádání: **pracovní strom na sdílení, `.git` na lokálním disku.**
+
+```bash
+git clone --separate-git-dir="$HOME/goaltree.git" \
+  https://github.com/pavelpavlovic/pavelpavlovic /mnt/samba/goaltree
+cd /mnt/samba/goaltree
+git checkout claude/grill-me-skill-install-yngom9
+git config core.fileMode false
+git config core.symlinks false
+git config core.ignorecase true
+```
+
+Soubor `.git` na sdílení obsahuje absolutní lokální cestu, takže **commitovat
+může jen ten jeden stroj**. Ostatní čtou a editují, ale do historie nezapisují —
+což je přesně vlastnost „jeden zapisovatel", kterou návrh chce.
+
+Z toho plynou pravidla, která platí všude ve stromu: **jen malá písmena a ASCII
+v názvech, žádné symlinky** (místo symlinku `CLAUDE.md` → `AGENTS.md` je řádek
+`@AGENTS.md`), konce řádků LF (`.gitattributes`). Skript volej jako
+`bash goaltree/bin/new-node.sh` — bit spustitelnosti se na sdílení nezachová.
+
+Provozní poznámky: v konfiguraci Samby nastav `oplocks = no`, míchají-li se
+klienti UNIX a Windows nad týmiž soubory (jinak hrozí poškození dat, ne jen
+zamykání). Při chybách zamykání přimountuj s `nobrl`.
 
 ## Doporučené skilly pro další session
 

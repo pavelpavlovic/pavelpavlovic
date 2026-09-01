@@ -67,6 +67,18 @@ Jen **malá písmena a ASCII**, pomlčky místo mezer. Žádná diakritika v ná
 adresářů a souborů. Žádné symlinky. (Aby strom šel později přenést na síťové
 úložiště, které nerozlišuje velikost písmen a symlinky nezvládá spolehlivě.)
 
+## Úložiště
+
+Strom leží na **SMB sdílení** a edituje se přímo tam; externí nástroje z něj
+jen čtou. **Repozitář `.git` na sdílení nepatří** — git zakládá zámek výhradním
+otevřením a přejmenovává ho, což jsou přesně operace, které jsou na SMB
+nespolehlivé. Pracovní strom tedy na sdílení, `.git` na lokálním disku
+(`git clone --separate-git-dir`), a commituje **jediný stroj**.
+
+Z toho plynou pravidla pojmenování výše a ještě dvě: konce řádků **LF**
+(hlídá `.gitattributes`) a spouštění skriptů přes `bash <cesta>`, protože
+bit spustitelnosti se na sdílení nezachová.
+
 ## Formát
 
 Každý soubor je koncept podle **OKF v0.2** — markdown s YAML frontmatterem,
