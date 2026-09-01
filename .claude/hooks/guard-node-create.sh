@@ -26,7 +26,7 @@ cat >&2 <<MSG
 Zablokováno: $blocked
 
 Uzel zakládej výhradně přes:
-    goaltree/bin/new-node.sh <rodič> <nazev-uzlu> ["popis"]
+    bash goaltree/bin/new-node.sh <rodič> <nazev-uzlu> ["popis"]
 
 Skript vynucuje stropy z POLICY.md (hloubka, počet dětí, tvar názvu),
 hlídá kolize velikosti písmen a přiděluje stabilní ID do registru.

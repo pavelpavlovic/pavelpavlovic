@@ -1,0 +1,5 @@
+# Sjednocené konce řádků. Strom má běžet i z SMB sdílení, kde se jinak
+# nakazí CRLF z windowsových klientů a diffy pak hlásí změnu celého souboru.
+* text=auto eol=lf
+*.png binary
+*.zip binary

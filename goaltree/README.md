@@ -17,7 +17,7 @@ záměr i jednotlivou činnost.
 ## Jak začít
 
 ```bash
-goaltree/bin/new-node.sh projects mujprojekt "K čemu ten projekt je"
+bash goaltree/bin/new-node.sh projects mujprojekt "K čemu ten projekt je"
 ```
 
 Pak do `raw-input.md` vlož **doslova**, co chceš — nadiktované, neučesané,
@@ -27,7 +27,7 @@ na to, co z něj nejde vyčíst, a navrhne rozpad.
 Rozpad dalších uzlů:
 
 ```bash
-goaltree/bin/new-node.sh goaltree/projects/mujprojekt revenue "Zdroje příjmů"
+bash goaltree/bin/new-node.sh goaltree/projects/mujprojekt revenue "Zdroje příjmů"
 ```
 
 Skript je **jediný sankcionovaný způsob**, jak uzel vznikne — vynucuje stropy,
